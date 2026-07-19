@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# Dataset
+data/
+.cache/
+
+# Kaggle
+kaggle.json
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
